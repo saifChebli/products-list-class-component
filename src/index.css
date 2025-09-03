@@ -1,0 +1,27 @@
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+  text-align: center;
+}
+
+.products-container{
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(4 , 300px);
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.product-card{
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+img{
+  width: 250px;
+}
